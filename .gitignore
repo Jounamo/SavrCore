@@ -1,0 +1,26 @@
+# Template machinery (untracked on purpose)
+.claude/
+todo.md
+scripts/init-site.sh
+docs/superpowers/
+.superpowers/
+
+# Stray design-reference drops (not part of the build, kept out of the site repo)
+scape.md
+Glassmorphic design update/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
+*.local
